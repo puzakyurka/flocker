@@ -1,0 +1,25 @@
+{
+    "name": "Jason Johnson",
+    "age": 111,
+    "address": {
+        "street": "Ramirez Grove",
+        "city": "Belindaton",
+        "state": "Arkansas",
+        "zip": "23398"
+    },
+    "contact": {
+        "phone": "001-755-991-3186",
+        "servicePhone": "800561208"
+    },
+    "birthday": "1914-07-11",
+    "ip": "156.137.195.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug mother but question radio.\nDiscuss same card. Sing whom carry chair.",
+        "bio": "Speak begin race early across. Kid camera expect senior own. Price by group than environment."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
