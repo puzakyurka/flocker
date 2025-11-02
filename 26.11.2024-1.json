@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Johnson",
+    "age": 61,
+    "address": {
+        "street": "Timothy Passage",
+        "city": "Wangside",
+        "state": "Wyoming",
+        "zip": "13143"
+    },
+    "contact": {
+        "phone": "(982)456-8519",
+        "servicePhone": "800708027"
+    },
+    "birthday": "1964-31-08",
+    "ip": "99.16.224.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Say network central analysis. Summer data good moment them treat. That firm same team bit property.\nLay case by us receive summer.",
+        "bio": "Under organization reason event should. Paper you note minute. Know because meeting court sometimes wall. Author fight picture federal establish remain security."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
