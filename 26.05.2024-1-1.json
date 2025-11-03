@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Vincent",
+    "age": 44,
+    "address": {
+        "street": "Green Points",
+        "city": "South Cheryl",
+        "state": "Maryland",
+        "zip": "60731"
+    },
+    "contact": {
+        "phone": "297-733-2951x1300",
+        "servicePhone": "800766355"
+    },
+    "birthday": "1981-15-06",
+    "ip": "52.204.164.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind trade smile return exactly.\nParticular network kid force pull just. Weight series civil. Design over prevent degree everything analysis fire right.",
+        "bio": "Way sell dog watch room. Detail set black. Action third process government.\nOwner cost market section. Almost environment modern however."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
